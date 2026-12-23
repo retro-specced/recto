@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Label",
+	"slug": "label",
+	"blockTypes": [
+		"core/paragraph"
+	],
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|mono",
+			"fontSize": "var:preset|font-size|label",
+			"lineHeight": "1.4"
+		},
+		"color": {
+			"text": "var:preset|color|ink-muted"
+		}
+	}
+}

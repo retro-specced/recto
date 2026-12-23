@@ -1,0 +1,620 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "680px",
+			"wideSize": "1200px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": false,
+			"customGradient": false,
+			"customDuotone": false,
+			"palette": [
+				{
+					"slug": "paper",
+					"name": "Paper",
+					"color": "#f3f0e8"
+				},
+				{
+					"slug": "paper-sunk",
+					"name": "Paper sunk",
+					"color": "#e7e2d6"
+				},
+				{
+					"slug": "ink",
+					"name": "Ink",
+					"color": "#141414"
+				},
+				{
+					"slug": "ink-muted",
+					"name": "Ink muted",
+					"color": "#57534a"
+				},
+				{
+					"slug": "rule-soft",
+					"name": "Rule soft",
+					"color": "#c9c3b4"
+				},
+				{
+					"slug": "signal",
+					"name": "Signal",
+					"color": "#0b3d91"
+				},
+				{
+					"slug": "mark",
+					"name": "Mark",
+					"color": "#f2c200"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"customFontSize": false,
+			"fluid": true,
+			"dropCap": false,
+			"fontFamilies": [
+				{
+					"slug": "sans",
+					"name": "Atkinson Hyperlegible Next",
+					"fontFamily": "\"Atkinson Hyperlegible Next\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Atkinson Hyperlegible Next",
+							"fontWeight": "200 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/atkinson-hyperlegible-next-latin-wght.woff2"
+							]
+						},
+						{
+							"fontFamily": "Atkinson Hyperlegible Next",
+							"fontWeight": "200 800",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "mono",
+					"name": "Atkinson Hyperlegible Mono",
+					"fontFamily": "\"Atkinson Hyperlegible Mono\", ui-monospace, monospace",
+					"fontFace": [
+						{
+							"fontFamily": "Atkinson Hyperlegible Mono",
+							"fontWeight": "200 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/atkinson-hyperlegible-mono-latin-wght.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "serif",
+					"name": "Recto Serif",
+					"fontFamily": "\"Recto Serif\", Charter, \"Iowan Old Style\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Recto Serif",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/recto-serif-latin-400.woff2"
+							]
+						},
+						{
+							"fontFamily": "Recto Serif",
+							"fontWeight": "400",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/recto-serif-latin-400-italic.woff2"
+							]
+						},
+						{
+							"fontFamily": "Recto Serif",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/recto-serif-latin-700.woff2"
+							]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "label",
+					"name": "Label",
+					"size": "0.8125rem",
+					"fluid": false
+				},
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "0.9375rem",
+					"fluid": false
+				},
+				{
+					"slug": "body",
+					"name": "Body",
+					"size": "1.125rem",
+					"fluid": false
+				},
+				{
+					"slug": "essay",
+					"name": "Essay",
+					"size": "1.1875rem",
+					"fluid": false
+				},
+				{
+					"slug": "lede",
+					"name": "Lede",
+					"size": "1.375rem",
+					"fluid": {
+						"min": "1.25rem",
+						"max": "1.375rem"
+					}
+				},
+				{
+					"slug": "h3",
+					"name": "H3",
+					"size": "1.3125rem",
+					"fluid": false
+				},
+				{
+					"slug": "h2",
+					"name": "H2",
+					"size": "1.75rem",
+					"fluid": {
+						"min": "1.5rem",
+						"max": "1.75rem"
+					}
+				},
+				{
+					"slug": "h1",
+					"name": "H1",
+					"size": "2.5rem",
+					"fluid": {
+						"min": "1.875rem",
+						"max": "2.5rem"
+					}
+				},
+				{
+					"slug": "display",
+					"name": "Display",
+					"size": "3.5rem",
+					"fluid": {
+						"min": "2.25rem",
+						"max": "3.5rem"
+					}
+				}
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"ch"
+			],
+			"spacingSizes": [
+				{
+					"slug": "10",
+					"name": "1",
+					"size": "4px"
+				},
+				{
+					"slug": "20",
+					"name": "2",
+					"size": "8px"
+				},
+				{
+					"slug": "30",
+					"name": "3",
+					"size": "12px"
+				},
+				{
+					"slug": "40",
+					"name": "4",
+					"size": "16px"
+				},
+				{
+					"slug": "50",
+					"name": "5",
+					"size": "24px"
+				},
+				{
+					"slug": "60",
+					"name": "6",
+					"size": "32px"
+				},
+				{
+					"slug": "70",
+					"name": "7",
+					"size": "48px"
+				},
+				{
+					"slug": "80",
+					"name": "8",
+					"size": "64px"
+				},
+				{
+					"slug": "90",
+					"name": "9",
+					"size": "96px"
+				}
+			]
+		},
+		"border": {
+			"radius": false
+		},
+		"shadow": {
+			"defaultPresets": false
+		},
+		"custom": {
+			"rule": {
+				"hair": "1px",
+				"bold": "3px"
+			},
+			"measure": "66ch",
+			"railWidth": "220px",
+			"gutter": "32px"
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|paper",
+			"text": "var:preset|color|ink"
+		},
+		"spacing": {
+			"padding": {
+				"left": "var:preset|spacing|50",
+				"right": "var:preset|spacing|50"
+			},
+			"blockGap": "var:preset|spacing|50"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|sans",
+			"fontSize": "var:preset|font-size|body",
+			"lineHeight": "1.6"
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var:preset|color|signal"
+				},
+				"typography": {
+					"textDecoration": "underline"
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontWeight": "700",
+					"lineHeight": "1.2"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|h1",
+					"lineHeight": "1.15",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|h2"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var:preset|font-size|h3",
+					"lineHeight": "1.33"
+				}
+			},
+			"caption": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small"
+				},
+				"color": {
+					"text": "var:preset|color|ink"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "0",
+					"width": "1px",
+					"style": "solid",
+					"color": "var:preset|color|ink"
+				},
+				"color": {
+					"background": "var:preset|color|ink",
+					"text": "var:preset|color|paper"
+				},
+				"typography": {
+					"fontWeight": "700",
+					"fontSize": "1rem",
+					"lineHeight": "1.5",
+					"textDecoration": "none"
+				},
+				"spacing": {
+					"padding": {
+						"top": "var:preset|spacing|30",
+						"bottom": "var:preset|spacing|30",
+						"left": "var:preset|spacing|50",
+						"right": "var:preset|spacing|50"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|signal",
+						"text": "var:preset|color|paper"
+					},
+					"border": {
+						"color": "var:preset|color|signal"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"color": {
+							"background": "transparent",
+							"text": "var:preset|color|ink"
+						},
+						"border": {
+							"width": "1px",
+							"style": "solid",
+							"color": "var:preset|color|ink"
+						},
+						"spacing": {
+							"padding": {
+								"top": "var:preset|spacing|30",
+								"bottom": "var:preset|spacing|30",
+								"left": "var:preset|spacing|50",
+								"right": "var:preset|spacing|50"
+							}
+						}
+					}
+				}
+			},
+			"core/code": {
+				"color": {
+					"background": "var:preset|color|paper-sunk"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|mono",
+					"fontSize": "var:preset|font-size|small"
+				},
+				"spacing": {
+					"padding": {
+						"top": "var:preset|spacing|40",
+						"bottom": "var:preset|spacing|40",
+						"left": "var:preset|spacing|50",
+						"right": "var:preset|spacing|50"
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var:preset|color|ink"
+				},
+				"border": {
+					"width": "1px 0 0 0"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "1rem",
+					"lineHeight": "1.5"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontWeight": "700",
+					"fontSize": "var:preset|font-size|body",
+					"lineHeight": "1.6"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var:preset|color|ink"
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-date": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|mono",
+					"fontSize": "var:preset|font-size|label",
+					"lineHeight": "1.4"
+				},
+				"color": {
+					"text": "var:preset|color|ink-muted"
+				}
+			},
+			"core/post-time-to-read": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|mono",
+					"fontSize": "var:preset|font-size|label",
+					"lineHeight": "1.4"
+				},
+				"color": {
+					"text": "var:preset|color|ink-muted"
+				}
+			},
+			"core/query-pagination-numbers": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|mono",
+					"fontSize": "var:preset|font-size|label",
+					"lineHeight": "1.4"
+				},
+				"color": {
+					"text": "var:preset|color|ink-muted"
+				}
+			},
+			"core/post-terms": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|mono",
+					"fontSize": "var:preset|font-size|label",
+					"lineHeight": "1.4"
+				},
+				"color": {
+					"text": "var:preset|color|ink-muted"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var:preset|color|ink-muted"
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-excerpt": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"lineHeight": "1.53"
+				}
+			},
+			"core/footnotes": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontFamily": "var:preset|font-family|sans",
+					"lineHeight": "1.53"
+				}
+			},
+			"core/table": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"lineHeight": "1.53"
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontSize": "var:preset|font-size|lede",
+					"lineHeight": "1.45"
+				},
+				"border": {
+					"top": {
+						"color": "var:preset|color|ink",
+						"width": "1px",
+						"style": "solid"
+					},
+					"bottom": {
+						"color": "var:preset|color|ink",
+						"width": "1px",
+						"style": "solid"
+					}
+				},
+				"spacing": {
+					"padding": {
+						"top": "var:preset|spacing|40",
+						"bottom": "var:preset|spacing|40"
+					}
+				}
+			}
+		}
+	},
+	"customTemplates": [
+		{
+			"name": "page-home",
+			"title": "Home page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "page-writing",
+			"title": "Writing page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "page-projects",
+			"title": "Projects page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "page-client-work",
+			"title": "Client work page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "page-about",
+			"title": "About page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "page-section",
+			"title": "Section page",
+			"postTypes": [
+				"page"
+			]
+		},
+		{
+			"name": "single-project-sheet",
+			"title": "Project sheet",
+			"postTypes": [
+				"post"
+			]
+		}
+	],
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Site band",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Colophon footer",
+			"area": "footer"
+		}
+	]
+}

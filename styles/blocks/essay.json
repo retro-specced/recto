@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Essay",
+	"slug": "essay",
+	"blockTypes": [
+		"core/post-content"
+	],
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|serif",
+			"fontSize": "var:preset|font-size|essay",
+			"lineHeight": "1.63"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans"
+				}
+			},
+			"caption": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans"
+				}
+			}
+		},
+		"blocks": {
+			"core/table": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans"
+				}
+			}
+		}
+	}
+}
